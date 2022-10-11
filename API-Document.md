@@ -1,3 +1,1 @@
-API Document
-
-https://api.seb39myfridge.ml/docs/docs.html
+Link : https://api.seb39myfridge.ml/docs/docs.html
